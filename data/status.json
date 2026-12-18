@@ -1,32 +1,32 @@
 {
  "version": 1,
  "source": "HOPT Intelligence Hub",
- "updatedAt": "2026-12-14T07:09:13Z",
- "latestFinishedAt": "2026-12-14T00:26:53Z",
- "total": 51,
+ "updatedAt": "2026-12-18T09:07:06Z",
+ "latestFinishedAt": "2026-12-18T00:27:27Z",
+ "total": 67,
  "groups": {
   "A1": {
-   "count": 14,
-   "lastDate": "2026-12-14",
-   "lastFinishedAt": "2026-12-14T00:06:48Z",
+   "count": 18,
+   "lastDate": "2026-12-18",
+   "lastFinishedAt": "2026-12-18T00:06:02Z",
    "lastStatus": "ok"
   },
   "A2": {
-   "count": 14,
-   "lastDate": "2026-12-14",
-   "lastFinishedAt": "2026-12-14T00:10:30Z",
+   "count": 18,
+   "lastDate": "2026-12-18",
+   "lastFinishedAt": "2026-12-18T00:08:46Z",
    "lastStatus": "ok"
   },
   "A3": {
-   "count": 13,
-   "lastDate": "2026-12-14",
-   "lastFinishedAt": "2026-12-14T00:15:06Z",
+   "count": 17,
+   "lastDate": "2026-12-18",
+   "lastFinishedAt": "2026-12-18T00:14:41Z",
    "lastStatus": "ok"
   },
   "A4": {
-   "count": 10,
-   "lastDate": "2026-12-14",
-   "lastFinishedAt": "2026-12-14T00:26:53Z",
+   "count": 14,
+   "lastDate": "2026-12-18",
+   "lastFinishedAt": "2026-12-18T00:27:27Z",
    "lastStatus": "ok"
   },
   "W": {
